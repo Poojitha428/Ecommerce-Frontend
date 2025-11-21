@@ -1,0 +1,12 @@
+{
+  "name": "ecommerce-frontend",
+  "version": "1.0.0",
+  "description": "Advanced e-commerce frontend demo",
+  "scripts": {
+    "start": "parcel index.html --open",
+    "build": "parcel build index.html --public-url ./"
+  },
+  "devDependencies": {
+    "parcel": "^2.9.0"
+  }
+}
